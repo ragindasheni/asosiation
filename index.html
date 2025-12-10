@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="css/style.css">
+  	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <!-- FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-XxXx..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <title>რესპონსიული ნავბარი — პალატა</title>
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-row">
+      <a href="#" class="brand" aria-label="პალატის მთავარ გვერდზე დაბრუნება">
+        <div class="logo"><img src="./img/logo.png" alt=""></div>
+        <div>
+         
+        </div>
+      </a>
+
+      <nav aria-label="ძირითადი ნავიგაცია">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="#about">პალატის შესახებ</a>
+            <div class="submenu" role="menu" aria-hidden="true">
+              <a class="sub-item" href="#mission">პალატის შესახებ</a>
+              <a class="sub-item" href="#team">სტრუქტურა</a>
+              <a class="sub-item" href="#locations">მენეჯმენტი</a>
+               <a class="sub-item" href="#locations">რეგიონული პალატები</a>
+                <a class="sub-item" href="#locations">კომიტეტები</a>
+                 <a class="sub-item" href="#locations">საერთაშორისო თანამშრომლობა</a>
+                  <a class="sub-item" href="#locations">კვლევები და დოკუმენტები</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#services">სერვისი</a>
+            <div class="submenu" role="menu" aria-hidden="true">
+              <a class="sub-item" href="#consulting">პროფესიული განათლება</a>
+              <a class="sub-item" href="#events">პრო-ფორმა კონტრაქტები</a>
+              <a class="sub-item" href="#events">წარმოშობის სერტიფიკატი</a>
+              <a class="sub-item" href="#events">ფორს-მაჟორი</a>
+              <a class="sub-item" href="#events">ATA Carnet</a>
+              <a class="sub-item" href="#events">არბიტრაჟი (GIAC)</a>
+              <a class="sub-item" href="#events">იურიდიული კონსულტაცია</a>
+              <a class="sub-item" href="#events">ფინანსებზე ხელმისაწვდომობა</a>
+              <a class="sub-item" href="#events">კონსულტაცია თავისუფალი ვაჭრობის შეთანხმებებზე</a>
+              <a class="sub-item" href="#events">საქექსპერტიზა</a>
+              <a class="sub-item" href="#events">მოიძიე პარტნიორი (EEN)</a>
+              <a class="sub-item" href="#events">GS1 საქართველო</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#activities">აქტივობები</a>
+            <div class="submenu" role="menu" aria-hidden="true">
+              <a class="sub-item" href="#workshops">სიახლეები</a>
+              <a class="sub-item" href="#projects">ღონისძიებები</a>
+              <a class="sub-item" href="#projects">პროექტები</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#members">წევრები</a>
+            <div class="submenu" role="menu" aria-hidden="true">
+              <a class="sub-item" href="#join">ჩვენი წევრები</a>
+              <a class="sub-item" href="#benefits">გახდი წევრი</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#georgia">საქართველოს შესახებ</a>
+            <div class="submenu" role="menu" aria-hidden="true">
+              <a class="sub-item" href="#history">ზოგადი ინფორმაცია</a>
+              <a class="sub-item" href="#culture">სასარგებლო ბმულები</a>
+              <a class="sub-item" href="#culture">ბიზნესის მხარდაჭერის პროგრამები</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">კონტაქტი</a>
+            <div class="submenu" role="menu" aria-hidden="true">
+              <a class="sub-item" href="#office">ოფისი</a>
+              <a class="sub-item" href="#support">სხიპპორი</a>
+            </div>
+          </li>
+
+        </ul>
+      </nav>
+
+      <!-- Burger -->
+      <button class="burger" aria-label="მენიუს გახსნა" id="burger">
+        <svg width="20" height="14" viewBox="0 0 20 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="20" height="2" rx="1" fill="currentColor"/>
+          <rect y="6" width="20" height="2" rx="1" fill="currentColor"/>
+          <rect y="12" width="20" height="2" rx="1" fill="currentColor"/>
+        </svg>
+      </button>
+
+    </div>
+
+    <!-- MOBILE PANEL -->
+    <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+      <ul class="mobile-list" id="mobileList">
+        <!-- each item corresponds to nav entries; the JS will copy structure from desktop or you can edit here manually -->
+        <li class="mobile-item">
+          <div>
+            <strong>პალატის შესახებ</strong>
+            
+          </div>
+          <div>
+            <button class="toggle" aria-expanded="false">+</button>
+          </div>
+          <div class="mobile-sub" aria-hidden="true">
+               <a class="sub-item" href="#mission">პალატის შესახებ</a>
+              <a class="sub-item" href="#team">სტრუქტურა</a>
+              <a class="sub-item" href="#locations">მენეჯმენტი</a>
+               <a class="sub-item" href="#locations">რეგიონული პალატები</a>
+                <a class="sub-item" href="#locations">კომიტეტები</a>
+                 <a class="sub-item" href="#locations">საერთაშორისო თანამშრომლობა</a>
+                  <a class="sub-item" href="#locations">კვლევები და დოკუმენტები</a>
+          </div>
+        </li>
+
+        <li class="mobile-item">
+          <div>
+            <strong>სერვისი</strong>
+          </div>
+          <div><button class="toggle" aria-expanded="false">+</button></div>
+          <div class="mobile-sub" aria-hidden="true">
+           <a class="sub-item" href="#consulting">პროფესიული განათლება</a>
+              <a class="sub-item" href="#events">პრო-ფორმა კონტრაქტები</a>
+              <a class="sub-item" href="#events">წარმოშობის სერტიფიკატი</a>
+              <a class="sub-item" href="#events">ფორს-მაჟორი</a>
+              <a class="sub-item" href="#events">ATA Carnet</a>
+              <a class="sub-item" href="#events">არბიტრაჟი (GIAC)</a>
+              <a class="sub-item" href="#events">იურიდიული კონსულტაცია</a>
+              <a class="sub-item" href="#events">ფინანსებზე ხელმისაწვდომობა</a>
+              <a class="sub-item" href="#events">კონსულტაცია თავისუფალი ვაჭრობის შეთანხმებებზე</a>
+              <a class="sub-item" href="#events">საქექსპერტიზა</a>
+              <a class="sub-item" href="#events">მოიძიე პარტნიორი (EEN)</a>
+              <a class="sub-item" href="#events">GS1 საქართველო</a>
+          </div>
+        </li>
+
+        <li class="mobile-item">
+          <div>
+            <strong>აქტივობები</strong>
+          </div>
+          <div><button class="toggle" aria-expanded="false">+</button></div>
+          <div class="mobile-sub" aria-hidden="true">
+            <a href="#workshops">სამუშაორობა</a>
+            <a href="#projects">პროექტები</a>
+          </div>
+        </li>
+
+        <li class="mobile-item">
+          <div>
+            <strong>წევრები</strong>
+          </div>
+          <div><button class="toggle" aria-expanded="false">+</button></div>
+          <div class="mobile-sub" aria-hidden="true">
+            <a href="#join">შეუერთდი</a>
+            <a href="#benefits">ქეშფორთი</a>
+          </div>
+        </li>
+
+        <li class="mobile-item">
+          <div>
+            <strong>საქართველოს შესახებ</strong>
+          </div>
+          <div><button class="toggle" aria-expanded="false">+</button></div>
+          <div class="mobile-sub" aria-hidden="true">
+            <a href="#history">ისტორია</a>
+            <a href="#culture">კულტურა</a>
+          </div>
+        </li>
+
+        <li class="mobile-item">
+          <div>
+            <strong>კონტაქტი</strong>
+          </div>
+          <div><button class="toggle" aria-expanded="false">+</button></div>
+          <div class="mobile-sub" aria-hidden="true">
+            <a href="#office">ოფისი</a>
+            <a href="#support">დახმარება</a>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+
+  </header>
+
+  <main style=" max-width:100%; margin:0 auto; " >
+     <section class="background-image">
+  <div class="glass-box" data-aos="fade-right">
+    <h2>ისარგებლეთ სახელმწიფო მხარდაჭერის პროგრამებით
+ვრცლად</h2>
+   
+    <button>ვრცლად</button>
+  </div>
+</section>
+    
+<section  class="services" id="services">
+  <h1 >სერვისები</h1>
+
+  <!-- MLEFT ARROW -->
+  <button class="carousel-btn left" id="leftArrow">
+    <i class="fas fa-chevron-left"></i>
+  </button>
+
+
+  <div class="services-wrapper">
+    
+    <div class="services-container" id="carousel">
+      <div class="service-card" data-aos="fade-up">
+        <i class="fas fa-chalkboard-teacher"></i>
+        <span class="service-span">ATA Carnet</span>
+        <p>საერთაშორისო საბაჟო დოკუმენტს, რომელიც ამარტივებს საქონლის გადაადგილებას, ტრანზიტს, დროებით იმპორტსა და ექსპორტს.</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-down">
+        <i class="fas fa-file-contract"></i>
+        <span class="service-span">თანადაფინანსების პროექტი</span>
+        <p>საქართველოს სავაჭრო-სამრეწველო პალატა იწყებს მეწარმე სუბიექტების საექსპორტო საქმიანობასთან დაკავშირებული ღონისძიებების თანადაფინანსების პროექტს</p>
+      </div>
+
+      <div class="service-card" data-aos="fade-up">
+        <i class="fas fa-globe"></i>
+        <span class="service-span">ფინანსებზე ხელმისაწვდომობა</span>
+        <p>დასაბუთებული დოკუმენტები საქონლის წარმოშობისთვის.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT ARROW -->
+  <button class="carousel-btn right" id="rightArrow">
+    <i class="fas fa-chevron-right"></i>
+  </button>
+  
+</section>
+<section class="background-image2">
+  <div class="overlay-box" data-aos="fade-up">
+    <h1>ღონისძიებები</h1>
+    <h3>შემოგვიერთდით ბიზნეს და პროფესიული განვითარების სამყაროში</h3>
+    <p>
+      პალატა რეგულარულად მართავს სემინარებს, ტრენინგებს, ბიზნეს–ფორუმებს 
+      და საერთაშორისო შეხვედრებს. გაიღრმავეთ ცოდნა, შექმენით ახალი კონტაქტები 
+      და გახდით ძლიერი ბიზნეს ქსელის ნაწილი.
+    </p>
+
+    <a href="#" class="event-btn">იხილეთ უახლოესი ღონისძიებები</a>
+  </div>
+</section>
+
+
+<section class="projects" id="projects">
+  <h2>პროექტები</h2>
+
+  <div class="projects-wrapper">
+    <button class="proj-arrow left" id="projLeft">❮</button>
+
+    <div class="projects-track" id="projectsTrack">
+      <div class="project-card" data-aos="fade-left">
+        <img src="img/pro1.png" alt="">
+        <h3>საერთაშორისო თანამშრომლობა</h3>
+        <p>გრძელვადიანი პარტნიორობა უცხოურ ორგანიზაციებთან.</p>
+      </div>
+
+      <div class="project-card" data-aos="fade-right">
+        <img src="img/pro2.jpg" alt="">
+        <h3>ბიზნეს მხარდაჭერა</h3>
+        <p>SME განვითარების პროგრამები და ფინანსებზე ხელმისაწვდომობა.</p>
+      </div>
+
+      <div class="project-card" data-aos="fade-down">
+        <img src="img/pro3.jpg" alt="">
+        <h3>ტრენინგები და სემინარები</h3>
+        <p>პროფესიული ტრენინგები და ცოდნის გაზიარება.</p>
+      </div>
+
+     
+    </div>
+
+    <button class="proj-arrow right" id="projRight">❯</button>
+  </div>
+</section>
+
+ <section class="partners" id="partners">
+  <h2>ჩვენი პარტნიორები</h2>
+  <div class="partners-grid">
+    <div class="partner-card" data-aos="fade-left">
+      <img src="img/part1.png" alt="Partner 1 Logo">
+    </div>
+    <div class="partner-card" data-aos="fade-right">
+      <img src="img/part2.gif" alt="Partner 2 Logo">
+    </div>
+    <div class="partner-card" data-aos="fade-up">
+      <img src="img/part3.jpg" alt="Partner 3 Logo">
+    </div>
+    <div class="partner-card" data-aos="fade-down">
+      <img src="img/part4.jpg" alt="Partner 4 Logo">
+    </div>
+    <div class="partner-card">
+      <img src="img/part5.jpg" alt="Partner 5 Logo" data-aos="fade-right">
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-logo">
+      <img src="img/logo.png" alt="Palata Logo">
+      <p class="tagline">ინოვაცია • სიზუსტე • განვითარება</p>
+    </div>
+
+    <div class="footer-container">
+
+      <div class="footer-column">
+        <h3>კონტაქტი</h3>
+        <p>პალატა, თბილისი, საქართველო</p>
+        <p>ტელ: +995 32 123 4567</p>
+        <p>ელ.ფოსტა: info@palata.ge</p>
+      </div>
+
+      <div class="footer-column social-icons">
+        <h3>სოციალური ქსელები</h3>
+        <div class="icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>სამუშაო საათები</h3>
+        <p>ორშ–პარ: 09:00 – 18:00</p>
+        <p>შაბათი: 10:00 – 15:00</p>
+        <p>კვირა: დახურული</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 პალატა. ყველა უფლება დაცულია.</p>
+  </div>
+</footer>
+
+
+  </main>
+
+<script>
+// BACKGROUND DARKEN ON SCROLL
+const servicesSection = document.getElementById("services");
+
+window.addEventListener("scroll", () => {
+  const rect = servicesSection.getBoundingClientRect();
+  if (rect.top < window.innerHeight * 0.6 && rect.bottom > 0) {
+    servicesSection.classList.add("active");
+  } else {
+    servicesSection.classList.remove("active");
+  }
+});
+
+// CAROUSEL ARROWS
+const carousel = document.getElementById("carousel");
+document.getElementById("leftArrow").addEventListener("click", () => {
+  carousel.scrollBy({ left: -300, behavior: "smooth" });
+});
+document.getElementById("rightArrow").addEventListener("click", () => {
+  carousel.scrollBy({ left: 300, behavior: "smooth" });
+});
+</script>
+   
+
+<!-- projects -->
+ <script>
+  // Background color on scroll
+const projectsSection = document.getElementById("projects");
+
+window.addEventListener("scroll", () => {
+  const top = projectsSection.getBoundingClientRect().top;
+  const height = projectsSection.offsetHeight;
+
+  if (top < window.innerHeight * 0.6 && top > -height * 0.4) {
+    projectsSection.classList.add("active");
+  } else {
+    projectsSection.classList.remove("active");
+  }
+});
+
+// Carousel arrows
+const track = document.getElementById("projectsTrack");
+document.getElementById("projLeft").onclick = () => {
+  track.scrollBy({ left: -320, behavior: "smooth" });
+};
+
+document.getElementById("projRight").onclick = () => {
+  track.scrollBy({ left: 320, behavior: "smooth" });
+};
+
+ </script>
+
+
+
+<!-- partners -->
+ <script>
+  // Background color change on scroll
+window.addEventListener('scroll', () => {
+  const partnersSection = document.querySelector('.partners');
+  const rect = partnersSection.getBoundingClientRect();
+  if(rect.top < window.innerHeight && rect.bottom > 0){
+    partnersSection.classList.add('active');
+  } else {
+    partnersSection.classList.remove('active');
+  }
+});
+
+ </script>
+
+ <script>
+document.addEventListener("scroll", function () {
+  const section = document.querySelector(".partners");
+  const rect = section.getBoundingClientRect();
+
+  if (rect.top < window.innerHeight * 0.6 && rect.bottom > 0) {
+    section.classList.add("active");
+  } else {
+    section.classList.remove("active");
+  }
+});
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,   // ანიმაციის სისწრაფე (1 წმ)
+    once: true        // მხოლოდ ერთხელ შესრულდეს
+  });
+</script>
+<script src="service.js"></script>
+  <script src="java.js"></script>
+</body>
+</html>
